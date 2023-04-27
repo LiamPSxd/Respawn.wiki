@@ -1,0 +1,6 @@
+# De la Caña Pérez Marcos Yahir
+# Hernández Domínguez Alan Armando
+# Huerta Mendoza Ameyalli
+# Méndez Trujillo Breayan
+# Pérez Sulvarán Liam Ibrahim
+# Vásquez Lozano Brandon
