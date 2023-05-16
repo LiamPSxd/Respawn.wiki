@@ -325,3 +325,112 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
         </tbody>
     </table>
 </html>
+<br><br>
+
+# CU-23 Mostrar videojuegos por categoría
+## Descripción de Caso de Uso
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-23 Mostrar videojuegos por categoría</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario puede visualizar los videojuegos de manera categorizada por las diferentes plataformas principales en el área.</td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe haber iniciado sesión y colocarse en la “Interfaz de Inicio”.</td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> a cualquiera de los apartados “Xbox”, “PlayStation”, “Nintendo” o “PC” <strong>(FA-01)</strong>.</p>
+                    <p>2. El sistema <u>verifica</u> que tenga conexión con la Base de Datos, <u>recupera</u> y <u>muestra</u> los videojuegos filtrados por su respectivo apartado seleccionado <strong>(Ex-01)</strong>.</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong></td>
+                <td>
+                    <p>FA-01 “No se seleccionó un apartado”:</p>
+                    <p>1. El usuario <u>selecciona</u> un apartado distinto de los anteriores mencionados.</p>
+                    <p>2. El sistema <u>redirecciona</u> al respectivo apartado.</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>Ex-01 “Pérdida de conexión a la Base de Datos”:</p>
+                    <p>2. El sistema al <u>recuperar</u> la información de las Divisas pierde la conexión con la Base de Datos y <u>muestra</u> un mensaje de "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde".</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>El usuario podrá ver los videojuegos de manera filtrada por sus plataformas.</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
+
+***
+
+## Diagrama de Robustez
+![Diagrama de Robustez CU-23](https://github.com/LiamPSxd/Respawn/assets/112488911/0e893962-5948-44e6-bdc9-f0a114cce60d)
+
+***
+
+## Diagrama de Secuencia
+![Diagrama de Secuencia CU-23](https://github.com/LiamPSxd/Respawn/assets/112488911/5f687060-b2f4-4467-beff-48c37a101382)
+
+***
+
+## Diagrama de Clases
+![Diagrama de Clase CU-23](https://github.com/LiamPSxd/Respawn/assets/112488911/20531785-14f0-4566-8384-fd0ea992c809)
+
+***
+
+## Descripción de Casos de Prueba
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>No.</strong></td>
+                <td><strong>Condiciones de Entrada</strong></td>
+                <td><strong>Entradas</strong></td>
+                <td><strong>Salidas Esperadas</strong></td>
+                <td><strong>Condiciones de Salida</strong></td>
+                <td><strong>Observaciones</strong></td>
+            </tr>
+            <tr>
+                <td>C1</td>
+                <td>El usuario selecciona un apartado</td>
+                <td>Selecciona "Xbox"</td>
+                <td>El sistema muestra los videojuegos ya categorizados</td>
+                <td>El sistema muestra todos los videojuegos con el mismo atributo de plataforma (Xbox)</td>
+                <td>Salida esperada</td>
+            </tr>
+            <tr>
+                <td>C2</td>
+                <td>El usuario selecciona un apartado</td>
+                <td>Selecciona "Ofertas"</td>
+                <td>El sistema muestra los videojuegos ya categorizados</td>
+                <td>El sistema muestra una lista de videojuegos disponibles con una oferta</td>
+                <td>Se obtuvo un resultado diferente al esperado debido a que se seleccionó un apartado no perteneciente a del caso de uso</td>
+            </tr>
+            <tr>
+                <td>C3</td>
+                <td>El usuario selecciona un apartado</td>
+                <td>Selecciona "Nintendo"</td>
+                <td>El sistema muestra los videojuegos ya categorizados</td>
+                <td>El sistema muestra un mensaje de error: "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde"</td>
+                <td>Se obtuvo el error debido a que no se tuvó conexión con la Base de Datos</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
