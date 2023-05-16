@@ -104,3 +104,113 @@
         </tbody>
     </table>
 </html>
+<br><br>
+
+# CU-11 Validar sesión al comprar
+## Descripción de Caso de Uso
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-11 Validar sesión al comprar</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>Para que el usuario pueda realizar la compra de algún videojuego, primero debe iniciar sesión para su validación.</td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe estar colocado en la “Interfaz del Videojuego” para realizar su respectiva compra.</td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el botón de “Comprar”.</p>
+                    <p>2. El sistema <u>valida</u> que se tenga una sesión activa con la información de las Cookies almacenadas, <u>recupera</u> la información del videojuego y <u>redirecciona</u> a la “Interfaz de Pago” <strong>(FA-01) (Ex-01)</strong>.</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong></td>
+                <td>
+                    <p>FA-01 “Inicio de sesión requerido”:</p>
+                    <p>2. El sistema <u>valida</u> la sesión del usuario, <u>determina</u> que no tiene una sesión activa y <u>muestra</u> un mensaje de “Necesitas tener una cuenta para continuar, ¿Desea iniciar sesión ahora?”</p>
+                    <p>3. El usuario <u>da clic</u> en el botón “Aceptar” sobre el mensaje.</p>
+                    <p>4. El sistema <u>redirecciona</u> a la “Interfaz de Inicio de Sesión”.</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>Ex-01 “Pérdida de conexión a la Base de Datos”:</p>
+                    <p>2. El sistema <u>pierde</u> la conexión con la Base de Datos y <u>no recupera</u> el videojuego, por lo que <u>muestra</u> un mensaje de " Se perdió la conexión con la Base de Datos. Por favor, intente más tarde".</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>El usuario puede continuar con la compra del videojuego deseado.</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
+
+***
+
+## Diagrama de Robustez
+![Diagrama de Robustez CU-11](https://github.com/LiamPSxd/Respawn/assets/112488911/cb2c86d8-2dcb-4f08-9444-cfbd736f5713)
+
+***
+
+## Diagrama de Secuencia
+![Diagrama de Secuencia CU-11](https://github.com/LiamPSxd/Respawn/assets/112488911/54c12d72-bc6a-44c7-910f-66ec418be3df)
+
+***
+
+## Diagrama de Clases
+![Diagrama de Clase CU-11](https://github.com/LiamPSxd/Respawn/assets/112488911/eb52c62b-1b6a-48be-9e49-a395548c4e5b)
+
+***
+
+## Descripción de Casos de Prueba
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>No.</strong></td>
+                <td><strong>Condiciones de Entrada</strong></td>
+                <td><strong>Entradas</strong></td>
+                <td><strong>Salidas Esperadas</strong></td>
+                <td><strong>Condiciones de Salida</strong></td>
+                <td><strong>Observaciones</strong></td>
+            </tr>
+            <tr>
+                <td>C1</td>
+                <td>El usuario quiere realizar la compra de algún videojuego</td>
+                <td>Da clic en "Comprar"</td>
+                <td>El sistema redirecciona a la "Interfaz de Pago"</td>
+                <td>El sistema redirecciona a la "Interfaz de Pago" para continuar con la compra por medio de la selección del método de pago</td>
+                <td>Salida esperada</td>
+            </tr>
+            <tr>
+                <td>C2</td>
+                <td>El usuario quiere realizar la compra de algún videojuego</td>
+                <td>Da clic en "Comprar"</td>
+                <td>El sistema redirecciona a la "Interfaz de Pago"</td>
+                <td>El sistema muestra un mensaje de advertencia: "Necesitas tener una cuenta para continuar, ¿Desea iniciar sesión ahora?", y redirecciona a la "Interfaz de Inicio de Sesión"</td>
+                <td>Se obtuvo la advertencia debido a que no se tenía una sesión iniciada</td>
+            </tr>
+            <tr>
+                <td>C3</td>
+                <td>El usuario quiere realizar la compra de algún videojuego</td>
+                <td>Da clic en "Comprar"</td>
+                <td>El sistema redirecciona a la "Interfaz de Pago"</td>
+                <td>El sistema muestra un mensaje de error: "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde"</td>
+                <td>Se obtuvo el error debido a que no se tuvó conexión con la Base de Datos</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
