@@ -434,3 +434,114 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
         </tbody>
     </table>
 </html>
+<br><br>
+
+# CU-29 Mostrar videojuego aleatorio
+## Descripción de Caso de Uso
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-29 Mostrar videojuego aleatorio</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario puede visualizar una propuesta de videojuego aleatorio estar ubicado en la “Interfaz de Inicio”.</td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe colocarse en la “Interfaz de Inicio”.</td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el apartado “Catálogo”.</p>
+                    <p>2. El sistema <u>recupera</u> la información de un videojuego de forma aleatoria y <u>muestra</u> el resultado en un mensaje.</p>
+                    <p>3. El usuario <u>da clic</u> en el botón “Ver detalles” <strong>(FA-01)</strong>.</p>
+                    <p>4. El sistema <u>redirecciona</u> a la “Interfaz del Videojuego” <strong>(Ex-01)</strong>.</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong></td>
+                <td>
+                    <p>FA-01 “Se seleccionó ‘No me interesa’”:</p>
+                    <p>3. El usuario <u>da clic</u> en el botón “No me interesa”.</p>
+                    <p>4. El sistema <u>cierra</u> el mensaje y <u>muestra</u> el catálogo de videojuegos.</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>Ex-01 “Pérdida de conexión a la Base de Datos”:</p>
+                    <p>4. El sistema al <u>recuperar</u> la información del Videojuego pierde la conexión con la Base de Datos y <u>muestra</u> un mensaje de "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde".</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>El usuario podrá ver algún videojuego “recomendado” por el sistema y posiblemente enganchar su atención en él.</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
+
+***
+
+## Diagrama de Robustez
+![Diagrama de Robustez CU-29](https://github.com/LiamPSxd/Respawn/assets/112488911/27a85b9a-e6ad-49d7-9b5a-798ba9c5a7fe)
+
+***
+
+## Diagrama de Secuencia
+![Diagrama de Secuencia CU-29](https://github.com/LiamPSxd/Respawn/assets/112488911/153012d6-5127-4b25-90d9-54c577807f2f)
+
+***
+
+## Diagrama de Clases
+![Diagrama de Clase CU-29](https://github.com/LiamPSxd/Respawn/assets/112488911/194be39b-ef0b-4a93-8205-29fbb328deb1)
+
+***
+
+## Descripción de Casos de Prueba
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>No.</strong></td>
+                <td><strong>Condiciones de Entrada</strong></td>
+                <td><strong>Entradas</strong></td>
+                <td><strong>Salidas Esperadas</strong></td>
+                <td><strong>Condiciones de Salida</strong></td>
+                <td><strong>Observaciones</strong></td>
+            </tr>
+            <tr>
+                <td>C1</td>
+                <td>El usuario está colocado en la "Interfaz de Inicio" y selecciona el apartado "Catálogo"</td>
+                <td>Selecciona "Ver detalles"</td>
+                <td>El sistema muestra en un mensaje un videojuego aleatorio</td>
+                <td>El sistema muestra la caratula y el título de un videojuego en un mensaje, posterior a la selección, redirecciona a la "Interfaz del Videojuego"</td>
+                <td>Salida esperada</td>
+            </tr>
+            <tr>
+                <td>C2</td>
+                <td>El usuario está colocado en la "Interfaz de Inicio" y selecciona el apartado "Catálogo"</td>
+                <td>Selecciona "No me interesa"</td>
+                <td>El sistema muestra en un mensaje un videojuego aleatorio</td>
+                <td>El sistema muestra la caratula y el título de un videojuego en un mensaje, posterior a la selección, cierra el mensaje y muestra el catálogo completo de videojuegos</td>
+                <td>Salida de mensaje esperada, pero con la diferencia de selección (cierra el mensaje y muestra catálogo)</td>
+            </tr>
+            <tr>
+                <td>C3</td>
+                <td>El usuario está colocado en la "Interfaz de Inicio" y selecciona el apartado "Catálogo"</td>
+                <td>Selecciona "Ver detalles"</td>
+                <td>El sistema muestra en un mensaje un videojuego aleatorio</td>
+                <td>El sistema muestra la caratula y el título de un videojuego en un mensaje, posterior a la selección, redirecciona a la "Interfaz del Videojuego", pero muestra un mensaje de error: "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde"</td>
+                <td>Se obtuvo el error debido a que no se tuvó conexión con la Base de Datos</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
