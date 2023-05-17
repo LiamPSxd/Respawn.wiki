@@ -56,6 +56,8 @@
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/f19990ba-0da0-491d-8413-3b7da48bddd3)
 ### Diagrama de robustez
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/090e997e-c1eb-46be-9449-a91e525fa59e)
+### Diagrama de clases
+![clases03](https://github.com/LiamPSxd/Respawn/assets/112489966/1615b675-15d0-4c86-ade5-b6c4acb9e029)
 ## CU-09 Generar ticket
 ### Descripción de caso de uso
 <html>
@@ -110,6 +112,8 @@
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/d650bdcb-249e-409b-ac28-d3fb6906e5ab)
 ### Diagrama de robustez
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/c6c07afa-8fa2-42ab-bb7d-f58805f66c64)
+### Diagrama de clases
+![clases09](https://github.com/LiamPSxd/Respawn/assets/112489966/ae10e335-144f-4b00-b657-f69be8ef1ed9)
 ## CU-15 Realizar búsqueda
 ### Descripción de caso de uso
 <html>
@@ -174,6 +178,8 @@
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/c3eba65d-f340-4dfb-bdb8-460ac1afa02d)
 ### Diagrama de robustez
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/904ea1a6-7d7f-4c20-b896-698b0bc01a39)
+### Diagrama de clases
+![clases15](https://github.com/LiamPSxd/Respawn/assets/112489966/21e60774-53b8-46c6-869e-752b22271f16)
 ## CU-21 Calificar videojuego
 ### Descripción de caso de uso
 <html>
@@ -238,3 +244,5 @@
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/d5a6cc1f-6525-45d6-9d01-5428041cc479)
 ### Diagrama de robustez
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/e9afa0c2-c0fc-4df5-812c-b66c2ba174e7)
+### Diagrama de clases
+![clases21](https://github.com/LiamPSxd/Respawn/assets/112489966/83605273-6f64-4ebe-84c3-7bc5c55f3dfc)
