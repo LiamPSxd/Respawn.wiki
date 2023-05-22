@@ -367,7 +367,7 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
                 <td><strong>Excepciones</strong></td>
                 <td>
                     <p>Ex-01 “Pérdida de conexión a la Base de Datos”:</p>
-                    <p>2. El sistema al <u>recuperar</u> la información de las Divisas pierde la conexión con la Base de Datos y <u>muestra</u> un mensaje de "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde".</p>
+                    <p>2. El sistema al <u>recuperar</u> la información de los Videojuegos pierde la conexión con la Base de Datos y <u>muestra</u> un mensaje de "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde".</p>
                 </td>
             </tr>
             <tr>
