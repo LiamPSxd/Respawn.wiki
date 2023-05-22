@@ -30,14 +30,14 @@
                 <td><strong>Flujo alternativo</strong></td>
                 <td>
                     <p>FA-01 “No se agregó el videojuego a la WishList”:</p>
-                    <p>4. El sistema <u>verifica</u> que el videojuego no se agregó a la lista y <u>muestra</u> un mensaje de "No se pudo agregar el Videojuego a su WishList. Por favor, intente más tarde" y vuelve al paso 1 del flujo normal.</p>
+                    <p>2. El sistema <u>verifica</u> que el videojuego no se agregó a la lista y <u>muestra</u> un mensaje de "No se pudo agregar el Videojuego a su WishList. Por favor, intente más tarde" y vuelve al paso 1 del flujo normal.</p>
                 </td>
             </tr>
             <tr>
                 <td><strong>Excepciones</strong></td>
                 <td>
                     <p>Ex-01 “Pérdida de conexión a la Base de Datos”:</p>
-                    <p>4. El sistema <u>verifica</u> la conexión con la Base de Datos, al no tener comunicación <u>establece</u> una conexión perdida, y <u>muestra</u> un mensaje de "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde".</p>
+                    <p>2. El sistema <u>verifica</u> la conexión con la Base de Datos, al no tener comunicación <u>establece</u> una conexión perdida, y <u>muestra</u> un mensaje de "Se perdió la conexión con la Base de Datos. Por favor, intente más tarde".</p>
                 </td>
             </tr>
             <tr>
