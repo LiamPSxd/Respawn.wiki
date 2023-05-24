@@ -71,3 +71,57 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
   <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/3de9afd9-4489-490c-bbdc-1680f5328705" />
 </p>
 
+# CU - 12 Visualizar caratula
+### Tabla de casos de Uso
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-12 Visualizar Carátula</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario puede visualizar la caratula de cualquier videojuego </td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe estar en la pantalla "Inicio" </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el botón de "Catálogo" en el menu superior de la pagina </p>
+                    <p>2. El sistema <u>redirige</u> al usuario a la Pantalla "Catálogo" y <u>muestra</u> el listado en forma de tarjetas de los videojuego (FA-.1)(EX-01)</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong>
+                </td>
+                <td>
+                    <P>FA-01: "Visualizar dentro de los detalles del videojuego"</P>
+                    <p>3. El usuario <u>da clic</u> en el boton "más detalles" </p>
+                    <p>4. El sistema <u>redirecciona</u> al usuario a la ventana "Detalles del videojuego" y <u>muestra</u> la informacion del videojuego y la caratula en primera posicion dentro de un Carousel HTML</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>EX-01 "Error del sistema"  </p>
+                    <p>2. El sistema <u>muestra</u> muestra un mensaje "Error del sistema al conectar con la base de datos" </p>
+                    <p>3.El usuario <u>da clic</u> en el boton "acpetar"</p>
+                    <p>El sistema <u>vuelve</u> al paso 1 del flujo normal</p>
+
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>El usuario podrá visualizar las caratulas de cualquier videojuego</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
