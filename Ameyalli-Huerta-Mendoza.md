@@ -246,3 +246,54 @@
 ![image](https://github.com/LiamPSxd/Respawn/assets/112489966/e9afa0c2-c0fc-4df5-812c-b66c2ba174e7)
 ### Diagrama de clases
 ![clases21](https://github.com/LiamPSxd/Respawn/assets/112489966/83605273-6f64-4ebe-84c3-7bc5c55f3dfc)
+## CU-27 Solicitar reembolso
+### Descripción de caso de uso
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-27 Solicitar reembolso</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario puede reembolsar un videojuego comprado</td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe haber comprado el videojuego que desea reembolsar y estar situado en su pantalla de detalles</td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el botón de "Reembolsar"”</p>
+                    <p>2. El sistema <u>redirecciona</u> a un formulario con los datos a comprobar de reembolso</p>
+                    <p>3. El usuario <u>rellena</u>el formulario y da clic en "Confirmar"</p>
+                    <p>4. El sistema <u>comprueba</u> los datos en la base de datos y autoriza el reembolso (EX-01) (FA-01)</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong></td>
+                <td>
+                    <p>FA-01 "Datos incorrectos":</p>
+                    <p>4. El El sistema <u>rechaza</u> el reembolso por datos incorrectos y muestra un mensaje "Datos no coincidentes"</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                  <p>EX-01 "Error en el reembolso":</p>
+                  <p>4. El El sistema <u>rechaza</u> el reembolso por fallos en la conexión y muestra un mensaje "No se ha podido realizar el reembolso"</p>
+              </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>El usuario recibe de vuelta el dinero en su cuenta y puede volver a comprar el videojuego</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
