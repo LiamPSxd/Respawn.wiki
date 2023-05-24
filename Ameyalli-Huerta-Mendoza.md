@@ -297,6 +297,7 @@
         </tbody>
     </table>
 </html>
+
 ### Diagrama de secuencia
 ![27r](https://github.com/LiamPSxd/Respawn/assets/112489966/4f47048c-7baa-4569-a242-66cfbeeb78c0)
 ### Diagrama de robustez
