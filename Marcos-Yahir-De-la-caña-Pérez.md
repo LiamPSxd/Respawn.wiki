@@ -127,3 +127,59 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
+
+
+# CU - 13 Visualizar video del videojuego
+### Tabla de casos de Uso
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-13 Mostrar video del Videojuego</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario puede visualizar un video de cualquier videojuego </td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe estar en la interfaz de "Mas detalles" de cualquier videojuego </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el botón "play" del video </p>
+                    <p>2. El sistema <u>muestra</u> el el video trailer del videojuego en su seccion  (FA-01)(EX-01)</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong>
+                </td>
+                <td>
+                    <P>FA-01: "Video en pantalla completa"</P>
+                    <p>2. El usuario <u>da clic</u> en el icono de "Pantalla completa" ubicado en el cintillo de acciones del video</p>
+                    <p>4. El sistema <u>entra</u> en modo pantalla completa y <u>reproduce</u> el video del Videojuego </p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>EX-01 "Error al cargar el video"  </p>
+                    <p>2. El sistema <u>muestra</u> muestra un mensaje "Error al cargar el vieo, Intentalo mas tarde" </p>
+                    <p>3.El usuario <u>da clic</u> en el boton "acpetar"</p>
+                    <p>El sistema <u>vuelve</u> al paso 1 del flujo normal</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>
+                    <p>El usuario puede reproducir los videos de los vidojuegos</p></td>
+            </tr>
+        </tbody>
+    </table>
+</html>
