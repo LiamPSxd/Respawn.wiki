@@ -280,14 +280,14 @@
                 <td><strong>Flujo alternativo</strong></td>
                 <td>
                     <p>FA-01 "Datos incorrectos":</p>
-                    <p>4. El El sistema <u>rechaza</u> el reembolso por datos incorrectos y muestra un mensaje "Datos no coincidentes"</p>
+                    <p>4. El sistema <u>rechaza</u> el reembolso por datos incorrectos y muestra un mensaje "Datos no coincidentes"</p>
                 </td>
             </tr>
             <tr>
                 <td><strong>Excepciones</strong></td>
                 <td>
                   <p>EX-01 "Error en el reembolso":</p>
-                  <p>4. El El sistema <u>rechaza</u> el reembolso por fallos en la conexión y muestra un mensaje "No se ha podido realizar el reembolso"</p>
+                  <p>4. El sistema <u>rechaza</u> el reembolso por fallos en la conexión y muestra un mensaje "No se ha podido realizar el reembolso"</p>
               </td>
             </tr>
             <tr>
