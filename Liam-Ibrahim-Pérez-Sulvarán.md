@@ -70,6 +70,10 @@
     <table>
         <tbody>
             <tr>
+                <td><strong>Nombre</strong></td>
+                <td><strong>Agregar videojuego a la WishList</strong></td>
+            </tr>
+            <tr>
                 <td><strong>No.</strong></td>
                 <td><strong>Condiciones de Entrada</strong></td>
                 <td><strong>Entradas</strong></td>
@@ -179,6 +183,10 @@
 <html>
     <table>
         <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td><strong>Validar sesión al comprar</strong></td>
+            </tr>
             <tr>
                 <td><strong>No.</strong></td>
                 <td><strong>Condiciones de Entrada</strong></td>
@@ -291,6 +299,10 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
     <table>
         <tbody>
             <tr>
+                <td><strong>Nombre</strong></td>
+                <td><strong>Cambiar divisa</strong></td>
+            </tr>
+            <tr>
                 <td><strong>No.</strong></td>
                 <td><strong>Condiciones de Entrada</strong></td>
                 <td><strong>Entradas</strong></td>
@@ -399,6 +411,10 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
 <html>
     <table>
         <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td><strong>Mostrar videojuegos por categoría</strong></td>
+            </tr>
             <tr>
                 <td><strong>No.</strong></td>
                 <td><strong>Condiciones de Entrada</strong></td>
@@ -510,6 +526,10 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
 <html>
     <table>
         <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td><strong>Mostrar videojuego aleatorio</strong></td>
+            </tr>
             <tr>
                 <td><strong>No.</strong></td>
                 <td><strong>Condiciones de Entrada</strong></td>
