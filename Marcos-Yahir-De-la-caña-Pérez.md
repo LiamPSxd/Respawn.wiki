@@ -73,6 +73,7 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
 
 # CU - 12 Visualizar caratula
 ### Tabla de casos de Uso
+
 <html>
     <table>
         <tbody>
@@ -124,11 +125,10 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
-        </tbody>
-    </table>
-</html>
+
 # CU - 13 Visualizar video del videojuego
 ### Tabla de casos de Uso
+
 <html>
     <table>
         <tbody>
