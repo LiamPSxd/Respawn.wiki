@@ -54,3 +54,6 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
+### Diagrama de Robustez
+
+![image](https://github.com/LiamPSxd/Respawn/assets/112489399/ed2e5f43-a596-42ed-ba47-0711c38f02ee)
