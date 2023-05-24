@@ -71,7 +71,7 @@
         <tbody>
             <tr>
                 <td><strong>Nombre</strong></td>
-                <td><strong>Agregar videojuego a la WishList</strong></td>
+                <td colspan="5"><strong>Agregar videojuego a la WishList</strong></td>
             </tr>
             <tr>
                 <td><strong>No.</strong></td>
@@ -185,7 +185,7 @@
         <tbody>
             <tr>
                 <td><strong>Nombre</strong></td>
-                <td><strong>Validar sesión al comprar</strong></td>
+                <td colspan="5"><strong>Validar sesión al comprar</strong></td>
             </tr>
             <tr>
                 <td><strong>No.</strong></td>
@@ -300,7 +300,7 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
         <tbody>
             <tr>
                 <td><strong>Nombre</strong></td>
-                <td><strong>Cambiar divisa</strong></td>
+                <td colspan="5"><strong>Cambiar divisa</strong></td>
             </tr>
             <tr>
                 <td><strong>No.</strong></td>
@@ -413,7 +413,7 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
         <tbody>
             <tr>
                 <td><strong>Nombre</strong></td>
-                <td><strong>Mostrar videojuegos por categoría</strong></td>
+                <td colspan="5"><strong>Mostrar videojuegos por categoría</strong></td>
             </tr>
             <tr>
                 <td><strong>No.</strong></td>
@@ -528,7 +528,7 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
         <tbody>
             <tr>
                 <td><strong>Nombre</strong></td>
-                <td><strong>Mostrar videojuego aleatorio</strong></td>
+                <td colspan="5"><strong>Mostrar videojuego aleatorio</strong></td>
             </tr>
             <tr>
                 <td><strong>No.</strong></td>
