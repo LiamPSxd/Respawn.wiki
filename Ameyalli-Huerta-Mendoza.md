@@ -297,3 +297,9 @@
         </tbody>
     </table>
 </html>
+### Diagrama de secuencia
+![27r](https://github.com/LiamPSxd/Respawn/assets/112489966/4f47048c-7baa-4569-a242-66cfbeeb78c0)
+### Diagrama de robustez
+![27](https://github.com/LiamPSxd/Respawn/assets/112489966/97c09c30-d018-4325-9c12-fd272e2bdf7a)
+### Diagrama de clases
+![27c](https://github.com/LiamPSxd/Respawn/assets/112489966/cad82204-2c7e-4c2e-a626-8cde64670eb5)
