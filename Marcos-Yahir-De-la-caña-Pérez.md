@@ -118,9 +118,10 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
 
                 </td>
             </tr>
-            <tr>
+             <tr>
                 <td><strong>Postcondiciones</strong></td>
-                <td>El usuario podrá visualizar las caratulas de cualquier videojuego</td>
+                <td>
+                    <p>El usuario podrá visualizar las caratulas de cualquier videojuego</p></td>
             </tr>
         </tbody>
     </table>
