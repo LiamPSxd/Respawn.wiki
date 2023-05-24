@@ -115,7 +115,6 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
                     <p>2. El sistema <u>muestra</u> muestra un mensaje "Error del sistema al conectar con la base de datos" </p>
                     <p>3.El usuario <u>da clic</u> en el boton "acpetar"</p>
                     <p>El sistema <u>vuelve</u> al paso 1 del flujo normal</p>
-
                 </td>
             </tr>
                   <tr>
