@@ -27,8 +27,8 @@
                     <p>1. El usuario <u>da clic</u> en el botón de “Perfil” identificado por un ícono </p>
                     <p>2. El sistema <u>muestra</u> un menú desplegable con las opciones de interacción del perfil de usuario</p>
                     <p>3. El usuario <u>da clic</u> en la opción “Cerrar Sesión” </p>
-                    <p>4. El sistema <u>muestra</u> al usuario un mensaje de advertencia para confirmar la acción (FA-01)</p>
-                    <p>5. El usuario <u>da clic</u> en el botón “Aceptar”</p>
+                    <p>4. El sistema <u>muestra</u> al usuario un mensaje de advertencia para confirmar la acción</p>
+                    <p>5. El usuario <u>da clic</u> en el botón “Aceptar”  (FA-01)</p>
                     <p>6. El sistema <u>redirecciona</u> al usuario a la ventana “Catálogo” y cierra la sesión del usuario</p>
                 </td>
             </tr>
