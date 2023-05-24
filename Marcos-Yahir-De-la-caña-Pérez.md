@@ -66,3 +66,8 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
   <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/291f77b1-20ec-4129-9bb0-11ea35919caf" />
 </p>
 
+### Diagrama de Clase
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/3de9afd9-4489-490c-bbdc-1680f5328705" />
+</p>
+
