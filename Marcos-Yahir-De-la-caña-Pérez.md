@@ -1,6 +1,6 @@
 A continuación se mostrará la documentacion de los casos de uso elaborados:
-## 
-Tabla de casos de Uso
+# CU - 01 Registrar nuevo usuario
+### Tabla de casos de Uso
 <html>
     <table>
         <tbody>
