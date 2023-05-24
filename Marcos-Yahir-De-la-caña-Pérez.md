@@ -1,2 +1,54 @@
-
-ola
+## Tabla de casos de Uso
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-01 Registrar nuevo usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario puede crear una cuenta de usuario en el sistema </td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe estar dentro de la aplicación en la pantalla “Inicio” </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el botón de “Perfil” identificado por un ícono </p>
+                    <p>2. El sistema <u>muestra</u> un menú desplegable con las opciones de interacción del perfil de usuario</p>
+                    <p>3. El usuario <u>da clic</u> en la opción “Crear cuenta ” </p>
+                    <p>4. El sistema <u>redirecciona</u> al usuario a la pantalla "Registro"</p>
+                    <p>5. El usuario <u>ingresa</u> sus datos en el formulario y <u>presiona</u> "crear cuenta" (FA-01)</p>
+                    <p>6. El sistema <u>valida</u> que no exista el usuario mediante el correo electrónico (EX-01), <u>guarda</u> los datos y <u>crea</u> el perfil del usuario. <u>Redirecciona</u> al usuario a la pantalla de inicio y <u>muestra</u> un mensaje de bienvenida. (EX-02) </p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong></td>
+                <td>
+                    <p>FA-01 “Campos Vacíos”:</p>
+                    <p>5. El sistema <u>valida</u> el formulario y <u>muestra</u> un error de "Campos Vacíos". Vuelve al paso 4 del flujo normal </p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>EX-01 "Usuario Existente"  </p>
+                    <p>6. El sistema <u>valida</u> el correo electronico en la base de datos de usuarios, <u>encuentra</u> al usuario y <u>muestra</u> el mensaje "Usuario registrado con el mismo correo, ingresa otra direccion de correo electronico" </p>
+                    <p>EX-02 "Error al guardar los datos"</p>
+                    <p>6. El sistema <u>valida</u> y <u>muestra</u> un mensaje de "Error al crear la cuenta de usaurio" y <u>redirige</u> a la misma página de "Registro" </p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>El usuario podrá realizar reseñas y comentarios en el contenido del catalogo de juegos, asi mismo, podra realizar compras dentro del sistema</td>
+            </tr>
+        </tbody>
+    </table>
+</html>
