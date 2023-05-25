@@ -133,7 +133,7 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
 
 ### Diagrama de Secuencia
 <p align="center">
-  <img src="" />
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/532b4757-b53c-4c7c-896e-a0fc04d06746" />
 </p>
 
 ### Diagrama de Clase
