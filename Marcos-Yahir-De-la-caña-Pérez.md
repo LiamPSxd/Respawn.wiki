@@ -126,6 +126,23 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
     </table>
 </html>
 
+### Diagrama de Robustez
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/7ccb2fec-d894-4e19-b25b-4c500d6c5b71"/>
+</p>
+
+### Diagrama de Secuencia
+<p align="center">
+  <img src="" />
+</p>
+
+### Diagrama de Clase
+<p align="center">
+  <img src="" />
+</p>
+
+
+
 # CU - 13 Visualizar video del videojuego
 ### Tabla de casos de Uso
 
