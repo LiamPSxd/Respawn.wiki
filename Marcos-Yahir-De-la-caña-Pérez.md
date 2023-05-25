@@ -194,7 +194,7 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
 
 ### Diagrama de Clase
 <p align="center">
-  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/bcc4e5bb-769f-4a7b-a97c-a5c38e7bc1a1" />
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/65998b26-05e9-4d16-8324-bd691bfdc597" />
 </p>
 
 # CU - 19 Filtrar por precio de menor a mayor
