@@ -325,21 +325,13 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
                 <td><strong>Flujo alternativo</strong>
                 </td>
                 <td>
-                    <P>FA-01: "El usuario selecciona Paypal como metodo de pago"</P>
-                    <p>5. El usuario <u>selecciona</u> Paypal como metodo de pago</p>
-                    <p>4. El sistema <u>redirecciona</u> al usuario a la pantalla simulada de "Login Paypal"</p>
-                    <p>FA-02: "Añadir nueva tarjeta"</p>
-                    <p>7. El usuario <u>da clic</u> en la opcion "Agregar tarjeta"</p>
-                    <p>8. El sistema <u>redirecciona</u> al usuario al la pantalla "Formulario para Agregar Tarjeta"</p>
-                    <p>9. El usuario <u>ingresa</u> los dato de su tarjeta y <u>da clic</u> en "guardar"</p>
-                    <p>10. El sistema <u>redirecciona</u> al usuario a la pantalla "Tarjetas guardadas" y <u>continua</u> en el paso 7 del flujo normal</p>
+                    <p> N/A </p>
                 </td>
             </tr>
             <tr>
                 <td><strong>Excepciones</strong></td>
                 <td>
-                    <p>EX-01 "CVV incorrecto"  </p>
-                    <p>10. El sistema <u>comprueba</u> el CVV ingresado por el usuario y <u>muestra</u> mensaje "CVV incorrecto"  </p>
+                    <p> N/A </p>
                 </td>
             </tr>
             <tr>
