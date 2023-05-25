@@ -181,3 +181,59 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
+
+# CU - 19 Filtrar por precio de menor a mayor
+### Tabla de casos de Uso
+
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-19 Filtrar por precio de menor a mayor</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario filtrar los videojuegos por su precio de manera ordenada de menor a mayor coste </td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe haber iniciado sesión y colocarse en la interfaz de "Catalogo" </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el componente de multiseleccion "Filtro" </p>
+                    <p>2. El sistema <u>muestra</u> una lista de varios filtros</p>
+                    <p>3. El usuario <u>selecciona</u> la opcion "Menor a mayor precio" (FA-01)</p>
+                    <P>El sistema <u>verifica</u> si tiene conexión a la Base de Datos. <u>Recupera</u> el precio de cada videojuego, los <u>reorganiza</u> de menor a mayor precio, <u>verifica</u> si hubo algun cambio en el orden y <u>muestra</u> un mensaje "Filtro aplicado con éxito" (EX-01)</P>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong>
+                </td>
+                <td>
+                    <P>FA-01: "El usuario selecciona el mismo filtro mas de una vez"</P>
+                    <p>5. El usuario <u>selecciona</u> el mismo filtro</p>
+                    <p>4. El sistema <u>verifica</u> que no hubo cambio en reorganizar los videojuego y <u>muestra</u> un mensaje "No se puede aplicar el filtro, por favor intente mas tarde" y <u>regresa</u> al paso 2 del flujo normal</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>EX-01 "Pérdida de conexión con la Base de Datos"  </p>
+                    <p>5. El sistema <u>recupera</u> la informacion de la divisa y <u>pierde</u> la conexion con la Base de Datos, entonces <u>muestra</u> un mensaje "Se perdio la conexión con la Base de Datos. Por favor, intente mas tarde" </p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>
+                    <p>El usuario puede visualizar los videojuegos de manera ordenada de menor a mayor en el filtro especifico de precio</p></td>
+            </tr>
+        </tbody>
+    </table>
+</html>
