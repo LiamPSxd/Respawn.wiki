@@ -342,3 +342,19 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
+### Diagrama de Robustez
+<p align="center">
+  <img src="" />
+</p>
+
+
+### Diagrama de Secuencia
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/fa78b379-69dc-4d3f-bd6e-9746dc0d30ea" />
+</p>
+
+### Diagrama de Clase
+<p align="center">
+  <img src="" />
+</p>
+
