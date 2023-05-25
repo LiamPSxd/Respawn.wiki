@@ -315,12 +315,10 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
                     <p>2. El sistema <u>redirecciona</u> al usuario a la pantalla "Detalles del videojuego" en donde se muestra el botón de comprar</p>
                     <p>3. El usuario <u>da clic</u> en el boton "Comprar"</p>
                     <p>4. El sistema <u>redirecciona</u> al usuario a la pantalla "Detalles de compra" en donde <u>muestra</u> la informacion del juego y las acciones a realizar mediante botones</p>
-                    <p>5. El usuario <u>selecciona</u> el metodo de pago "Tarjeta" (FA-01)</p>
-                    <p>6. El sistema <u>redirecciona</u> al usuario a la pantalla "Tarjetas guardadas"</p>
-                    <p>7. El usuario <u>selecciona</u> la tarjeta guardada (FA-02)</p>
-                    <p>8. El sistema <u>rediricciona</u> al usuario a la pantalla "CVV"</p>
-                    <p>9. El usuario <u>escribe</u> el CVV y <u>da clic</u> en el botón "Confirmar" (EX-01)</p>
-                    <P>10. El sistema <u>compara</u> la información guardada con el CVV ingresado, <u>valida</u> la compra y <u>habilita</u> el botón ver ticket</P>
+                    <p>5. El usuario <u>selecciona</u> el metodo de pago</p>
+                    <p>6. El sistema <u>redirecciona</u> a la pantalla del metodo de pago [CU-10]</p>
+                    <p>7. El usuario <u>da clic</u> en el botón "Confirmar"</p>
+                    <P>8. El sistema <u>valida</u> la compra y <u>habilita</u> el botón ver ticket</P>
                 </td>
             </tr>
             <tr>
