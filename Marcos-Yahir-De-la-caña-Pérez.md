@@ -318,7 +318,7 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
                     <p>5. El usuario <u>selecciona</u> el metodo de pago</p>
                     <p>6. El sistema <u>redirecciona</u> a la pantalla del metodo de pago [CU-10]</p>
                     <p>7. El usuario <u>da clic</u> en el botón "Confirmar"</p>
-                    <P>8. El sistema <u>valida</u> la compra y <u>habilita</u> el botón ver ticket <link href="https://github.com/LiamPSxd/Respawn/wiki/Ameyalli-Huerta-Mendoza#cu-09-generar-ticket">CU-09</link> </P>
+                    <P>8. El sistema <u>valida</u> la compra y <u>habilita</u> el botón ver ticket  <a href="https://github.com/LiamPSxd/Respawn/wiki/Ameyalli-Huerta-Mendoza#cu-09-generar-ticket">[CU-09]</a></P>
                 </td>
             </tr>
             <tr>
