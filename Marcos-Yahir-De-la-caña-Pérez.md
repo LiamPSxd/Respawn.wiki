@@ -126,22 +126,6 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
     </table>
 </html>
 
-### Diagrama de Robustez
-<p align="center">
-  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/5017df49-f497-4639-a2b9-4f9f627901f8" />
-</p>
-
-### Diagrama de Secuencia
-<p align="center">
-  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/5e59d2ef-088c-4b5d-8a52-841672a66e78" />
-</p>
-
-### Diagrama de Clase
-<p align="center">
-  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/bcc4e5bb-769f-4a7b-a97c-a5c38e7bc1a1" />
-</p>
-
-
 # CU - 13 Visualizar video del videojuego
 ### Tabla de casos de Uso
 
@@ -198,6 +182,21 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
     </table>
 </html>
 
+### Diagrama de Robustez
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/5017df49-f497-4639-a2b9-4f9f627901f8" />
+</p>
+
+### Diagrama de Secuencia
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/5e59d2ef-088c-4b5d-8a52-841672a66e78" />
+</p>
+
+### Diagrama de Clase
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/bcc4e5bb-769f-4a7b-a97c-a5c38e7bc1a1" />
+</p>
+
 # CU - 19 Filtrar por precio de menor a mayor
 ### Tabla de casos de Uso
 
@@ -253,6 +252,22 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
+
+### Diagrama de Robustez
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/fc40fba6-6221-4a57-8e00-9ab6b19ab722" />
+</p>
+
+### Diagrama de Secuencia
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/cc4aa8fa-1595-4009-a867-f2e8f9fba0ab" />
+</p>
+
+### Diagrama de Clase
+<p align="center">
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/b2789675-1283-4ab6-ab51-5938fd8780c2" />
+</p>
+
 
 # CU-25 Comprar Videojuego
 ### Tabla de casos de Uso
