@@ -318,7 +318,7 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
                     <p>5. El usuario <u>selecciona</u> el metodo de pago</p>
                     <p>6. El sistema <u>redirecciona</u> a la pantalla del metodo de pago [CU-10]</p>
                     <p>7. El usuario <u>da clic</u> en el botón "Confirmar"</p>
-                    <P>8. El sistema <u>valida</u> la compra y <u>habilita</u> el botón ver ticket</P>
+                    <P>8. El sistema <u>valida</u> la compra y <u>habilita</u> el botón ver ticket <link href="https://github.com/LiamPSxd/Respawn/wiki/Ameyalli-Huerta-Mendoza#cu-09-generar-ticket">CU-09</link> </P>
                 </td>
             </tr>
             <tr>
@@ -342,15 +342,15 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
+
 ### Diagrama de Robustez
 <p align="center">
   <img src="" />
 </p>
 
-
 ### Diagrama de Secuencia
 <p align="center">
-  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/fa78b379-69dc-4d3f-bd6e-9746dc0d30ea" />
+  <img src="https://github.com/LiamPSxd/Respawn/assets/112489399/8bdbc9d4-7021-44cc-80d0-27dec732349d" />
 </p>
 
 ### Diagrama de Clase
