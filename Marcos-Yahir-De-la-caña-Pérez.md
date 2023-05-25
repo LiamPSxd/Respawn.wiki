@@ -237,3 +237,70 @@ A continuación se mostrará la documentacion de los casos de uso elaborados:
         </tbody>
     </table>
 </html>
+
+# CU-25 Comprar Videojuego
+### Tabla de casos de Uso
+
+<html>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>Nombre</strong></td>
+                <td>CU-25 Comprar Videojuego</td>
+            </tr>
+            <tr>
+                <td><strong>Descripción</strong></td>
+                <td>El usuario podra comprar en su perfil un videojuego disponible en el catálogo </td>
+            </tr>
+            <tr>
+                <td><strong>Actores</strong></td>
+                <td>Usuario</td>
+            </tr>
+            <tr>
+                <td><strong>Precondición</strong></td>
+                <td>El usuario debe haber iniciado sesión y colocarse en la interfaz de "Catalogo" </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo normal</strong></td>
+                <td>
+                    <p>1. El usuario <u>da clic</u> en el boton "Más detalles" ubicado en la tarjeta del videojuego que desea comprar </p>
+                    <p>2. El sistema <u>redirecciona</u> al usuario a la pantalla "Detalles del videojuego" en donde se muestra el botón de comprar</p>
+                    <p>3. El usuario <u>da clic</u> en el boton "Comprar"</p>
+                    <p>4. El sistema <u>redirecciona</u> al usuario a la pantalla "Detalles de compra" en donde <u>muestra</u> la informacion del juego y las acciones a realizar mediante botones</p>
+                    <p>5. El usuario <u>selecciona</u> el metodo de pago "Tarjeta" (FA-01)</p>
+                    <p>6. El sistema <u>redirecciona</u> al usuario a la pantalla "Tarjetas guardadas"</p>
+                    <p>7. El usuario <u>selecciona</u> la tarjeta guardada (FA-02)</p>
+                    <p>8. El sistema <u>rediricciona</u> al usuario a la pantalla "CVV"</p>
+                    <p>9. El usuario <u>escribe</u> el CVV y <u>da clic</u> en el botón "Confirmar" (EX-01)</p>
+                    <P>10. El sistema <u>compara</u> la información guardada con el CVV ingresado, <u>valida</u> la compra y <u>habilita</u> el botón ver ticket</P>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Flujo alternativo</strong>
+                </td>
+                <td>
+                    <P>FA-01: "El usuario selecciona Paypal como metodo de pago"</P>
+                    <p>5. El usuario <u>selecciona</u> Paypal como metodo de pago</p>
+                    <p>4. El sistema <u>redirecciona</u> al usuario a la pantalla simulada de "Login Paypal"</p>
+                    <p>FA-02: "Añadir nueva tarjeta"</p>
+                    <p>7. El usuario <u>da clic</u> en la opcion "Agregar tarjeta"</p>
+                    <p>8. El sistema <u>redirecciona</u> al usuario al la pantalla "Formulario para Agregar Tarjeta"</p>
+                    <p>9. El usuario <u>ingresa</u> los dato de su tarjeta y <u>da clic</u> en "guardar"</p>
+                    <p>10. El sistema <u>redirecciona</u> al usuario a la pantalla "Tarjetas guardadas" y <u>continua</u> en el paso 7 del flujo normal</p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Excepciones</strong></td>
+                <td>
+                    <p>EX-01 "CVV incorrecto"  </p>
+                    <p>10. El sistema <u>comprueba</u> el CVV ingresado por el usuario y <u>muestra</u> mensaje "CVV incorrecto"  </p>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Postcondiciones</strong></td>
+                <td>
+                    <p>El usuario puede visualizar su ticket de compra y se habilita el boton "Reembolso" al visualizar el videojuego previamente comprado</p></td>
+            </tr>
+        </tbody>
+    </table>
+</html>
