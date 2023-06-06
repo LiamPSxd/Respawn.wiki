@@ -51,7 +51,7 @@
 ***
 
 ## Diagrama de Robustez
-![Diagrama de Robustez CU-05](https://github.com/LiamPSxd/Respawn/assets/112488911/b4bb61d3-c5c4-4185-b2f8-e4e9f08b8476)
+![Diagrama de Robustez CU-05](https://github.com/LiamPSxd/Respawn/assets/112488911/3f9eb905-df9e-48e3-ac6d-7fb12dec9f76)
 
 ***
 
@@ -280,7 +280,7 @@ Por último, <u>verifica</u> si se aplicó el cambio por completo y <u>muestra</
 ***
 
 ## Diagrama de Robustez
-![Diagrama de Robustez CU-17](https://github.com/LiamPSxd/Respawn/assets/112488911/f2fd6813-1dcb-4ddc-be92-6996464e5971)
+![Diagrama de Robustez CU-17](https://github.com/LiamPSxd/Respawn/assets/112488911/550fab18-cde9-41e2-89f5-faab6b74fafa)
 
 ***
 
